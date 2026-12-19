@@ -1,0 +1,7 @@
+game_no,game_id,game_date,dow,opponent,kickoff,final_whistle,game_length_min,attendance,kickoff_type,other_events_same_day
+1,espn:401872656,2026-09-09,Wed,New England Patriots,2026-09-09 17:23:21,2026-09-09 20:24:42,181,68744,evening,Mariners @ T-Mobile Park 13:11-15:30
+2,espn:401872977,2026-10-04,Sun,Los Angeles Chargers,2026-10-04 13:25:38,2026-10-04 16:44:00,198,68691,afternoon,Kraken @ Climate Pledge Arena 17:17-19:49
+3,espn:401872992,2026-10-11,Sun,San Francisco 49ers,2026-10-11 13:25:19,2026-10-11 16:42:08,197,68664,afternoon,
+4,espn:401873022,2026-10-25,Sun,Kansas City Chiefs,2026-10-25 17:22:41,2026-10-25 20:15:28,173,68740,evening,
+5,espn:401873036,2026-11-02,Mon,Chicago Bears,2026-11-02 17:16:25,2026-11-02 20:23:28,187,68739,evening,
+6,espn:401873048,2026-11-08,Sun,Arizona Cardinals,2026-11-08 13:25:41,2026-11-08 16:20:35,175,68636,afternoon,

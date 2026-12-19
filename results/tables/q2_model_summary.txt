@@ -1,0 +1,34 @@
+Question 2 model: did_post_s ~ log2_crowd + C(venue, Treatment('Lumen Field')) + evening + weekend  (OLS, HC3)
+events = 64  by stadium: {'T-Mobile Park': 50, 'Lumen Field': 14}  by sport: {'Baseball': 50, 'Soccer': 9, 'Football': 5}
+crowd range 6,952 - 68,740
+R2 = 0.719, adj R2 = 0.700
+log2_crowd: +12.67 s per doubling (95% CI +9.3 to +16.0, p = 1.5e-13)
+T-Mobile Park vs Lumen Field, same crowd: +10.94 s (95% CI +5.9 to +16.0, p = 2.1e-05)
+evening: +9.02 (p = 6.41e-05); weekend: +2.04 (p = 0.384)
+tipping point (prediction = 20 s, average start-time/day mix): Lumen Field 29,930, T-Mobile Park 16,444
+same stadium (Lumen Field, n = 14): soccer vs football at the same crowd -8.3 s (p = 0.22)
+crowd-only model: adj R2 = 0.620, leave-one-out R2 = 0.588
+80/20 split: train n=51 R2=0.714 MAE=6.4; test n=13 R2=0.739 MAE=4.0; test noticeable accuracy 0.923
+500 random 80/20 splits: test R2 median 0.632 (middle 80%: 0.302 to 0.783); test MAE median 6.5
+leave-one-event-out: R2 = 0.669, MAE = 6.3 s; noticeable accuracy 0.844 vs baseline 0.766
+confusion (rows actual not/noticeable, cols predicted) = [[7, 8], [2, 47]]
+
+per-station effect (mean extra s per stop, 90 min after the end):
+        venue     type  events  median_crowd  both_stations  intl_dist_c09  stadium_c13
+  Lumen Field Football       5       68691.0           34.8           33.4         37.1
+  Lumen Field   Soccer       9       14793.0            7.1           10.1          1.0
+T-Mobile Park Baseball      50       35614.0           32.9           17.0         63.1
+
+walk from each stadium to each station:
+      stadium              station station_id  straight_line_m  walk_min
+  Lumen Field Int'l Dist/Chinatown        C09              443       7.2
+  Lumen Field              Stadium        C13              563       9.2
+T-Mobile Park Int'l Dist/Chinatown        C09              844      13.7
+T-Mobile Park              Stadium        C13              401       6.5
+
+                                                  term     coef   ci_low  ci_high  p_value
+0                                            Intercept -174.564 -224.164 -124.965    0.000
+1  C(venue, Treatment('Lumen Field'))[T.T-Mobile Park]   10.943    5.904   15.982    0.000
+2                                           log2_crowd   12.665    9.305   16.025    0.000
+3                                              evening    9.019    4.597   13.441    0.000
+4                                              weekend    2.037   -2.550    6.623    0.384

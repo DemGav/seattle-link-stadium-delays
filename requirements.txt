@@ -1,0 +1,8 @@
+duckdb>=1.1
+tzdata
+pandas
+pyarrow
+numpy
+statsmodels
+patsy
+matplotlib

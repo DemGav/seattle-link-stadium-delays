@@ -1,0 +1,6 @@
+term,coef,ci_low,ci_high,p_value
+Intercept,-174.5644,-224.164,-124.9648,0.0
+"C(venue, Treatment('Lumen Field'))[T.T-Mobile Park]",10.9429,5.9041,15.9818,0.0
+log2_crowd,12.6652,9.3053,16.0252,0.0
+evening,9.0187,4.5966,13.4408,0.0001
+weekend,2.0366,-2.55,6.6231,0.3842

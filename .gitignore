@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw and intermediate data (~3.5 GB), rebuilt by the scripts in src/.
+# Kept in git: event lists + attendance sources, table samples, and small analysis tables.
+staging/
+logs/
+data/*
+!data/samples/
+!data/events/
+data/events/*.parquet
+!data/analysis/
+data/analysis/*
+!data/analysis/csv/
+
+# Secrets
+.env
+
+# Local backup, Office lock files, OS clutter
+.backup/
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store

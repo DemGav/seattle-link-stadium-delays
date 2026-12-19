@@ -1,0 +1,65 @@
+event_id,date,name,venue,type,crowd_size,log2_crowd,evening,weekend,did_post_s,did_post_c09_s,did_post_c13_s,loo_pred
+espn:401814700,2026-03-26,Cleveland Guardians at Seattle Mariners,T-Mobile Park,Baseball,44938.0,15.46,1,0,42.55,-4.03,101.23,41.15
+espn:401814705,2026-03-27,Cleveland Guardians at Seattle Mariners,T-Mobile Park,Baseball,36987.0,15.17,1,0,33.85,-1.53,78.5,37.64
+espn:401814777,2026-04-01,New York Yankees at Seattle Mariners,T-Mobile Park,Baseball,23415.0,14.52,0,0,26.69,17.31,43.41,19.77
+espn:401814889,2026-04-10,Houston Astros at Seattle Mariners,T-Mobile Park,Baseball,44468.0,15.44,1,0,30.11,8.19,69.32,41.37
+espn:401814919,2026-04-12,Houston Astros at Seattle Mariners,T-Mobile Park,Baseball,29071.0,14.83,0,1,31.63,14.06,63.63,25.7
+espn:401814928,2026-04-13,Houston Astros at Seattle Mariners,T-Mobile Park,Baseball,18648.0,14.19,0,0,21.44,12.59,38.91,15.6
+espn:401814984,2026-04-17,Texas Rangers at Seattle Mariners,T-Mobile Park,Baseball,28253.0,14.79,1,0,25.66,6.25,61.59,32.94
+espn:401815037,2026-04-21,Athletics Athletics at Seattle Mariners,T-Mobile Park,Baseball,19092.0,14.22,1,0,20.27,18.88,23.47,25.76
+espn:401815052,2026-04-22,Athletics Athletics at Seattle Mariners,T-Mobile Park,Baseball,15704.0,13.94,0,0,17.42,6.69,39.62,12.43
+espn:401815170,2026-05-01,Kansas City Royals at Seattle Mariners,T-Mobile Park,Baseball,36384.0,15.15,1,0,44.57,34.57,63.11,37.05
+espn:401815200,2026-05-03,Kansas City Royals at Seattle Mariners,T-Mobile Park,Baseball,39408.0,15.27,0,1,36.56,19.48,72.03,31.39
+espn:401815211,2026-05-04,Atlanta Braves at Seattle Mariners,T-Mobile Park,Baseball,26934.0,14.72,1,0,21.74,14.41,35.02,32.15
+espn:401815225,2026-05-05,Atlanta Braves at Seattle Mariners,T-Mobile Park,Baseball,27128.0,14.73,1,0,32.36,20.96,59.62,31.94
+espn:401815240,2026-05-06,Atlanta Braves at Seattle Mariners,T-Mobile Park,Baseball,23648.0,14.53,0,0,17.79,9.87,32.49,20.61
+espn:401853907,2026-05-10,Washington Spirit at Seattle Reign FC,Lumen Field,Soccer,7597.0,12.89,1,1,-10.14,-1.32,-27.78,2.86
+espn:401815388,2026-05-17,San Diego Padres at Seattle Mariners,T-Mobile Park,Baseball,40365.0,15.3,1,1,44.17,23.6,86.48,40.79
+espn:401815401,2026-05-18,Chicago White Sox at Seattle Mariners,T-Mobile Park,Baseball,31409.0,14.94,1,0,27.19,19.78,42.58,34.84
+espn:401815416,2026-05-19,Chicago White Sox at Seattle Mariners,T-Mobile Park,Baseball,28837.0,14.82,1,0,41.12,27.21,68.4,32.85
+espn:401815431,2026-05-20,Chicago White Sox at Seattle Mariners,T-Mobile Park,Baseball,24492.0,14.58,0,0,13.48,7.11,25.78,21.62
+espn:401815618,2026-06-03,New York Mets at Seattle Mariners,T-Mobile Park,Baseball,27969.0,14.77,0,0,9.8,6.59,16.37,24.45
+espn:401815786,2026-06-16,Baltimore Orioles at Seattle Mariners,T-Mobile Park,Baseball,27396.0,14.74,1,0,37.77,28.44,56.04,31.9
+espn:401815800,2026-06-17,Baltimore Orioles at Seattle Mariners,T-Mobile Park,Baseball,28068.0,14.78,1,0,32.83,25.15,47.9,32.58
+espn:401815811,2026-06-18,Baltimore Orioles at Seattle Mariners,T-Mobile Park,Baseball,43053.0,15.39,0,0,39.37,29.44,59.73,30.62
+espn:401814478,2026-06-20,Boston Red Sox at Seattle Mariners,T-Mobile Park,Baseball,45663.0,15.48,1,1,45.51,22.7,92.81,43.21
+espn:401815852,2026-06-21,Boston Red Sox at Seattle Mariners,T-Mobile Park,Baseball,45577.0,15.48,0,1,35.03,18.93,67.26,34.42
+espn:401815961,2026-06-29,Los Angeles Angels at Seattle Mariners,T-Mobile Park,Baseball,37100.0,15.18,1,0,46.71,18.23,103.86,37.37
+espn:401815976,2026-06-30,Los Angeles Angels at Seattle Mariners,T-Mobile Park,Baseball,32372.0,14.98,1,0,33.49,19.96,59.68,35.17
+espn:401816000,2026-07-02,Los Angeles Angels at Seattle Mariners,T-Mobile Park,Baseball,36019.0,15.14,1,0,42.99,19.84,89.48,36.97
+espn:401816044,2026-07-05,Toronto Blue Jays at Seattle Mariners,T-Mobile Park,Baseball,37415.0,15.19,0,1,30.97,15.34,62.9,30.78
+espn:401853939,2026-07-12,Portland Thorns FC at Seattle Reign FC,Lumen Field,Soccer,14793.0,13.85,0,1,3.27,6.64,-3.58,2.83
+espn:401816153,2026-07-17,San Francisco Giants at Seattle Mariners,T-Mobile Park,Baseball,42595.0,15.38,1,0,53.23,21.65,112.83,39.71
+espn:401816183,2026-07-19,San Francisco Giants at Seattle Mariners,T-Mobile Park,Baseball,36204.0,15.14,0,1,30.85,18.84,54.76,30.1
+espn:401816199,2026-07-20,Cincinnati Reds at Seattle Mariners,T-Mobile Park,Baseball,35929.0,15.13,1,0,29.18,14.08,57.93,37.27
+espn:401816214,2026-07-21,Cincinnati Reds at Seattle Mariners,T-Mobile Park,Baseball,35239.0,15.1,1,0,44.17,34.11,64.34,36.41
+espn:401816229,2026-07-22,Cincinnati Reds at Seattle Mariners,T-Mobile Park,Baseball,38236.0,15.22,0,0,24.31,17.58,37.66,29.52
+espn:401816345,2026-07-31,Minnesota Twins at Seattle Mariners,T-Mobile Park,Baseball,43489.0,15.41,1,0,40.76,20.83,79.29,40.56
+espn:401816397,2026-08-04,Detroit Tigers at Seattle Mariners,T-Mobile Park,Baseball,35752.0,15.13,1,0,43.39,24.85,84.1,36.82
+espn:401816412,2026-08-05,Detroit Tigers at Seattle Mariners,T-Mobile Park,Baseball,40743.0,15.31,1,0,33.56,18.21,60.76,39.5
+espn:401816422,2026-08-06,Detroit Tigers at Seattle Mariners,T-Mobile Park,Baseball,26750.0,14.71,0,0,11.01,4.73,22.94,23.56
+espn:401816438,2026-08-07,Tampa Bay Rays at Seattle Mariners,T-Mobile Park,Baseball,39468.0,15.27,1,0,19.92,10.43,39.58,39.43
+espn:401853970,2026-08-14,Chicago Stars FC at Seattle Reign FC,Lumen Field,Soccer,7646.0,12.9,1,0,12.47,12.26,12.8,-5.46
+espn:401816621,2026-08-21,Chicago Cubs at Seattle Mariners,T-Mobile Park,Baseball,46018.0,15.49,1,0,52.19,27.47,103.83,41.15
+espn:401816636,2026-08-22,Chicago Cubs at Seattle Mariners,T-Mobile Park,Baseball,45681.0,15.48,1,1,36.46,8.98,94.63,44.49
+espn:401816651,2026-08-23,Chicago Cubs at Seattle Mariners,T-Mobile Park,Baseball,44649.0,15.45,0,1,34.4,14.49,74.57,34.07
+espn:401816663,2026-08-24,Philadelphia Phillies at Seattle Mariners,T-Mobile Park,Baseball,35293.0,15.11,1,0,54.72,24.63,112.81,36.22
+espn:401816678,2026-08-25,Philadelphia Phillies at Seattle Mariners,T-Mobile Park,Baseball,37600.0,15.2,1,0,39.72,18.36,83.79,37.85
+espn:401816693,2026-08-26,Philadelphia Phillies at Seattle Mariners,T-Mobile Park,Baseball,33642.0,15.04,0,0,18.92,9.51,38.18,27.45
+espn:761755,2026-08-29,Chicago Fire FC at Seattle Sounders FC,Lumen Field,Soccer,38287.0,15.22,0,1,19.39,18.26,21.92,20.33
+espn:401816795,2026-09-03,Athletics Athletics at Seattle Mariners,T-Mobile Park,Baseball,27368.0,14.74,1,0,30.77,17.16,53.74,32.12
+espn:401816809,2026-09-04,Athletics Athletics at Seattle Mariners,T-Mobile Park,Baseball,34134.0,15.06,1,0,43.0,30.88,66.29,35.93
+espn:401816865,2026-09-08,Texas Rangers at Seattle Mariners,T-Mobile Park,Baseball,35476.0,15.11,1,0,39.06,14.59,89.95,36.7
+espn:401816887,2026-09-10,Texas Rangers at Seattle Mariners,T-Mobile Park,Baseball,24784.0,14.6,0,0,20.8,10.72,40.96,21.33
+espn:401853998,2026-09-12,Bay FC at Seattle Reign FC,Lumen Field,Soccer,8191.0,13.0,1,1,-3.8,-4.56,-2.22,2.57
+espn:401817042,2026-09-22,Houston Astros at Seattle Mariners,T-Mobile Park,Baseball,33382.0,15.03,1,0,30.13,11.45,69.14,35.93
+espn:401817113,2026-09-27,Los Angeles Angels at Seattle Mariners,T-Mobile Park,Baseball,44761.0,15.45,0,1,29.52,18.84,50.65,34.5
+espn:761798,2026-10-01,Sporting Kansas City at Seattle Sounders FC,Lumen Field,Soccer,28587.0,14.8,1,0,20.48,18.63,24.31,22.09
+espn:401854016,2026-10-02,North Carolina Courage at Seattle Reign FC,Lumen Field,Soccer,6952.0,12.76,1,0,-0.33,4.87,-11.44,-4.83
+espn:401872977,2026-10-04,Los Angeles Chargers at Seattle Seahawks,Lumen Field,Football,68691.0,16.07,0,1,34.94,31.14,42.65,30.26
+espn:401872992,2026-10-11,San Francisco 49ers at Seattle Seahawks,Lumen Field,Football,68664.0,16.07,0,1,26.64,36.12,8.2,31.82
+espn:401873022,2026-10-25,Kansas City Chiefs at Seattle Seahawks,Lumen Field,Football,68740.0,16.07,1,1,32.46,17.71,61.72,41.56
+espn:761916,2026-10-28,Houston Dynamo FC at Seattle Sounders FC,Lumen Field,Soccer,29036.0,14.83,1,0,11.99,17.23,0.65,23.64
+espn:401854037,2026-11-01,Orlando Pride at Seattle Reign FC,Lumen Field,Soccer,16095.0,13.97,0,1,10.3,18.46,-6.04,3.63
+espn:401873036,2026-11-02,Chicago Bears at Seattle Seahawks,Lumen Field,Football,68739.0,16.07,1,0,36.68,30.76,45.91,38.33
+espn:401873048,2026-11-08,Arizona Cardinals at Seattle Seahawks,Lumen Field,Football,68636.0,16.07,0,1,43.15,51.3,27.12,28.72

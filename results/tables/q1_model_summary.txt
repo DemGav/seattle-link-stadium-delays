@@ -1,0 +1,25 @@
+Question 1 model: dwell_s ~ C(window) + C(st_dir) + C(game_id) + game_m60 + game_m45 + game_m30 + game_m15 + game_p0 + game_p15 + game_p30 + game_p45 + game_p60 + game_p75 + game_p90 + game_p105 + stad_m45 + stad_m30 + stad_m15 + stad_p0 + stad_p15 + stad_p30 + stad_p45 + stad_p60 + stad_p75 + stad_p90 + stad_p105 + did_m60 + did_m45 + did_m30 + did_m15 + did_p0 + did_p15 + did_p30 + did_p45 + did_p60 + did_p75 + did_p90 + did_p105
+OLS, SEs clustered by service day.
+rows (train stops) = 7,968; service days = 17; games = 6
+R2 = 0.424, adj R2 = 0.419 (single train stops are noisy)
+80/20 split: train 6,333 stops R2 = 0.414 (MAE 19.0 s), test 1,635 stops R2 = 0.453 (MAE 19.3 s)
+  80% model's did_w vs DiD measured on the 20%: R2 = 0.345, MAE = 14.7 s, noticeable yes/no agrees in 8/12 windows
+200 random 80/20 splits: median train R2 0.423, median test R2 0.419 (middle 80%: 0.368 to 0.458); curve gap median 16.9 s; noticeable windows agree median 8/12
+leave-one-game-out (72 game x window predictions): R2 = 0.176, MAE = 21.0 s
+  noticeable (>= 20 s) yes/no: accuracy = 0.667 vs baseline 0.514; confusion (rows actual F/T, cols predicted F/T) = [[20, 15], [9, 28]]
+significant (p<0.05) from -45 to +90 min vs the final whistle
+peak 54.5 s in window +30 to +45; first window after the peak below 20 s: +75; first window not significant: +90
+
+    window_start  did_s  ci_low  ci_high  p_value        window  logo_min  logo_max  games_positive  did_train80  did_measured_test20
+0            -60  -7.67  -20.54     5.21     0.24    -60 to -45    -11.10     -4.63               2        -6.66               -14.25
+1            -45  17.76    6.40    29.12     0.00    -45 to -30     13.73     21.06               4        20.65                -9.28
+2            -30  19.07    1.54    36.60     0.03    -30 to -15     10.90     24.65               5        13.64                45.81
+3            -15  23.90    9.85    37.95     0.00     -15 to +0     20.37     27.91               5        21.25                22.88
+4              0  40.38   21.50    59.27     0.00     +0 to +15     33.39     45.64               6        35.13                61.85
+5             15  38.62   28.09    49.14     0.00    +15 to +30     34.09     43.61               6        35.63                41.25
+6             30  54.46   37.06    71.85     0.00    +30 to +45     49.99     64.81               5        56.46                48.01
+7             45  42.06   26.04    58.08     0.00    +45 to +60     34.92     49.22               6        38.77                33.59
+8             60  33.69    8.06    59.33     0.01    +60 to +75     21.98     40.09               5        31.88                37.19
+9             75  18.09    6.17    30.00     0.00    +75 to +90     12.91     22.50               5        12.11                44.31
+10            90  -3.61  -13.87     6.65     0.49   +90 to +105     -7.53     -0.27               3        -3.37                -3.15
+11           105   4.28   -9.62    18.17     0.55  +105 to +120      1.31      8.32               3        -1.05                20.23

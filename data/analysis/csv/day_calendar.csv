@@ -1,0 +1,294 @@
+service_date,dow,day_type,holiday,has_rail,rail_1line_trains,rail_2line_trains,rail_1line_ratio,rail_2line_ratio,rail_disrupted,seahawks_game,world_cup_match,n_events_lumen_tmobile,max_crowd_lumen_tmobile,husky_stadium_event,cpa_event,events
+2026-02-13,Fri,weekday,,true,115,0,0.46,0.0,true,false,false,0,,false,false,
+2026-02-14,Sat,saturday,,true,164,8,0.74,0.14,true,false,false,1,68000.0,false,true,Other sports @ Lumen Field 15:30; Show @ Climate Pledge Arena 20:00
+2026-02-15,Sun,sunday,,true,146,1,0.71,0.02,true,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-02-16,Mon,holiday,Presidents Day,true,155,21,1.0,1.0,false,false,false,0,,false,false,
+2026-02-17,Tue,weekday,,true,249,77,1.0,1.15,false,false,false,0,,false,false,
+2026-02-18,Wed,weekday,,true,248,75,1.0,1.12,false,false,false,0,,false,true,Other sports @ Climate Pledge Arena 18:00
+2026-02-19,Thu,weekday,,true,244,65,0.98,0.98,false,false,false,0,,false,false,
+2026-02-20,Fri,weekday,,true,219,59,0.88,0.91,false,false,false,0,,false,false,
+2026-02-21,Sat,saturday,,true,223,45,1.0,0.87,false,false,false,0,,false,false,
+2026-02-22,Sun,sunday,,true,208,53,1.19,1.23,true,false,false,1,31606.0,false,true,Sounders @ Lumen Field 18:25; Concert @ Climate Pledge Arena 19:30
+2026-02-23,Mon,weekday,,true,217,41,0.87,0.65,true,false,false,0,,false,false,
+2026-02-24,Tue,weekday,,true,252,68,1.01,1.05,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-02-25,Wed,weekday,,true,240,67,0.96,1.02,false,false,false,0,,false,false,
+2026-02-26,Thu,weekday,,true,168,48,0.67,0.72,true,false,false,0,,false,false,
+2026-02-27,Fri,weekday,,true,201,60,0.81,0.9,true,false,false,0,,false,true,Other sports @ Climate Pledge Arena 19:00
+2026-02-28,Sat,saturday,,true,222,73,1.0,1.26,true,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:12
+2026-03-01,Sun,sunday,,true,208,67,1.01,1.4,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-03-02,Mon,weekday,,true,252,74,1.01,1.1,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-03-03,Tue,weekday,,true,249,0,1.0,0.0,true,false,false,0,,false,false,
+2026-03-04,Wed,weekday,,true,250,20,1.0,0.29,true,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-03-05,Thu,weekday,,true,252,67,1.01,0.99,false,false,false,0,,false,false,
+2026-03-06,Fri,weekday,,true,250,74,1.0,1.09,false,false,false,0,,false,false,
+2026-03-07,Sat,saturday,,true,224,58,1.0,0.94,false,false,false,1,7000.0,false,true,Concert @ Lumen Field 18:30; Kraken @ Climate Pledge Arena 19:10
+2026-03-08,Sun,sunday,,true,205,48,0.99,0.95,false,false,false,0,,false,false,
+2026-03-09,Mon,weekday,,true,249,0,1.0,0.0,true,false,false,1,7000.0,false,true,Show @ Climate Pledge Arena 16:30; Concert @ Lumen Field 20:30
+2026-03-10,Tue,weekday,,true,251,68,1.01,0.99,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-03-11,Wed,weekday,,true,251,72,1.01,1.03,false,false,false,0,,false,true,Other sports @ Climate Pledge Arena 19:00
+2026-03-12,Thu,weekday,,true,249,76,1.0,1.07,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-03-13,Fri,weekday,,true,220,58,0.88,0.81,true,false,false,0,,false,false,
+2026-03-14,Sat,saturday,,true,226,66,1.01,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-03-15,Sun,sunday,,true,142,38,0.68,0.72,true,false,false,0,,false,true,Kraken @ Climate Pledge Arena 17:08
+2026-03-16,Mon,weekday,,true,251,69,1.01,0.96,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-03-17,Tue,weekday,,true,252,75,1.01,1.04,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:20
+2026-03-18,Wed,weekday,,true,250,0,1.0,0.0,true,false,false,0,,false,false,
+2026-03-19,Thu,weekday,,true,250,0,1.0,0.0,true,false,false,0,,false,false,
+2026-03-20,Fri,weekday,,true,251,0,1.01,0.0,true,false,false,0,,false,false,
+2026-03-21,Sat,saturday,,false,0,0,0.0,0.0,false,false,false,0,,false,false,
+2026-03-22,Sun,sunday,,false,0,0,0.0,0.0,false,false,false,0,,false,false,
+2026-03-23,Mon,weekday,,true,231,61,0.93,0.82,true,false,false,0,,false,false,
+2026-03-24,Tue,weekday,,true,251,71,1.01,0.96,false,false,false,0,,false,false,
+2026-03-25,Wed,weekday,,true,249,75,1.0,1.0,false,false,false,0,,false,false,
+2026-03-26,Thu,weekday,,true,251,74,1.01,0.99,false,false,false,1,44938.0,false,false,Mariners @ T-Mobile Park 19:12
+2026-03-27,Fri,weekday,,true,251,72,1.01,0.95,false,false,false,1,36987.0,false,true,Concert @ Climate Pledge Arena 17:00; Mariners @ T-Mobile Park 18:46
+2026-03-28,Sat,saturday,,true,226,184,1.01,1.12,false,false,false,2,43283.0,false,false,Mariners @ T-Mobile Park 18:41; Concert @ Lumen Field 19:00
+2026-03-29,Sun,sunday,,true,208,205,1.01,3.06,true,false,false,1,30800.0,false,true,Other sports @ Climate Pledge Arena 16:00; Mariners @ T-Mobile Park 16:21
+2026-03-30,Mon,weekday,,true,248,242,1.0,1.25,true,false,false,1,27291.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-03-31,Tue,weekday,,true,197,193,0.79,0.95,true,false,false,2,32790.0,false,false,Mariners @ T-Mobile Park 18:41; Concert @ Lumen Field 19:00
+2026-04-01,Wed,weekday,,true,243,241,0.98,1.11,false,false,false,2,23415.0,false,false,Mariners @ T-Mobile Park 13:11; Concert @ Lumen Field 19:30
+2026-04-02,Thu,weekday,,true,249,245,1.0,1.07,false,false,false,1,7000.0,false,true,Kraken @ Climate Pledge Arena 19:09; Concert @ Lumen Field 20:00
+2026-04-03,Fri,weekday,,true,245,243,0.99,1.04,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 19:00
+2026-04-04,Sat,saturday,,true,226,222,1.01,1.3,true,false,false,1,7000.0,false,true,Kraken @ Climate Pledge Arena 19:08; Concert @ Lumen Field 20:00
+2026-04-05,Sun,sunday,,true,208,206,1.01,1.31,true,false,false,0,,false,false,
+2026-04-06,Mon,weekday,,true,248,235,1.0,1.0,false,false,false,0,,false,false,
+2026-04-07,Tue,weekday,,true,248,244,1.0,1.03,false,false,false,0,,false,false,
+2026-04-08,Wed,weekday,,true,242,245,0.98,1.03,false,false,false,0,,false,false,
+2026-04-09,Thu,weekday,,true,246,242,0.99,1.02,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-04-10,Fri,weekday,,true,247,245,1.0,1.03,false,false,false,1,44468.0,false,false,Mariners @ T-Mobile Park 18:40
+2026-04-11,Sat,saturday,,true,224,217,0.99,1.18,true,false,false,1,43294.0,false,true,Kraken @ Climate Pledge Arena 16:15; Mariners @ T-Mobile Park 18:41
+2026-04-12,Sun,sunday,,true,210,205,1.01,1.0,false,false,false,1,29071.0,false,false,Mariners @ T-Mobile Park 13:11
+2026-04-13,Mon,weekday,,true,249,247,1.0,1.03,false,false,false,1,18648.0,false,true,Mariners @ T-Mobile Park 13:12; Kraken @ Climate Pledge Arena 18:40
+2026-04-14,Tue,weekday,,true,250,236,1.01,0.98,false,false,false,2,36128.0,false,false,Other sports @ Lumen Field 19:00; Concert @ Lumen Field 20:00
+2026-04-15,Wed,weekday,,true,243,228,0.98,0.95,false,false,false,1,7000.0,false,false,Show @ Lumen Field 19:30
+2026-04-16,Thu,weekday,,true,209,204,0.84,0.85,true,false,false,0,,false,false,
+2026-04-17,Fri,weekday,,true,251,248,1.01,1.02,false,false,false,1,28253.0,false,false,Mariners @ T-Mobile Park 18:40
+2026-04-18,Sat,saturday,,true,223,222,0.99,1.04,false,false,false,2,45552.0,false,true,Mariners @ T-Mobile Park 16:17; Sounders @ Lumen Field 18:40; Other sports @ Climate Pledge Arena 19:00
+2026-04-19,Sun,sunday,,true,50,42,0.24,0.2,true,false,false,1,35474.0,false,false,Mariners @ T-Mobile Park 13:12
+2026-04-20,Mon,weekday,,true,230,218,0.93,0.9,false,false,false,2,20203.0,false,false,Mariners @ T-Mobile Park 18:41; Concert @ Lumen Field 20:00
+2026-04-21,Tue,weekday,,true,232,244,0.94,1.0,false,false,false,1,19092.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-04-22,Wed,weekday,,true,246,238,0.99,0.98,false,false,false,1,15704.0,false,true,Mariners @ T-Mobile Park 13:11; Other sports @ Climate Pledge Arena 19:00
+2026-04-23,Thu,weekday,,true,251,247,1.02,1.02,false,false,false,0,,false,false,
+2026-04-24,Fri,weekday,,true,248,247,1.0,1.02,false,false,false,0,,false,false,
+2026-04-25,Sat,saturday,,true,210,164,0.93,0.76,true,false,false,1,31785.0,false,true,Other sports @ Climate Pledge Arena 19:00; Sounders @ Lumen Field 19:40
+2026-04-26,Sun,sunday,,true,192,157,0.92,0.76,true,false,false,1,8211.0,false,false,Reign @ Lumen Field 17:08
+2026-04-27,Mon,weekday,,true,250,248,1.01,1.02,false,false,false,0,,false,false,
+2026-04-28,Tue,weekday,,true,239,240,0.97,0.99,false,false,false,0,,false,false,
+2026-04-29,Wed,weekday,,true,234,234,0.95,0.96,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 19:00
+2026-04-30,Thu,weekday,,true,244,237,0.99,0.97,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 19:00
+2026-05-01,Fri,weekday,,true,243,237,0.98,0.98,false,false,false,1,36384.0,false,false,Mariners @ T-Mobile Park 18:46
+2026-05-02,Sat,saturday,,true,226,171,1.01,0.79,true,false,false,2,42794.0,false,false,Mariners @ T-Mobile Park 19:00; Concert @ Lumen Field 19:00
+2026-05-03,Sun,sunday,,true,210,206,1.01,1.0,false,false,false,2,39408.0,false,false,Mariners @ T-Mobile Park 13:11; Concert @ Lumen Field 19:30
+2026-05-04,Mon,weekday,,true,248,248,1.0,1.02,false,false,false,1,26934.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-05-05,Tue,weekday,,true,248,244,1.01,1.0,false,false,false,1,27128.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-05-06,Wed,weekday,,true,248,246,1.01,1.01,false,false,false,2,23648.0,false,false,Mariners @ T-Mobile Park 13:12; Show @ Lumen Field 19:30
+2026-05-07,Thu,weekday,,true,251,245,1.02,1.01,false,false,false,0,,false,false,
+2026-05-08,Fri,weekday,,true,248,245,1.0,1.01,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:05
+2026-05-09,Sat,saturday,,true,226,222,1.01,1.02,false,false,false,2,31528.0,false,true,Concert @ Climate Pledge Arena 19:00; Sounders @ Lumen Field 19:40; Concert @ Lumen Field 20:00
+2026-05-10,Sun,sunday,,true,208,206,1.0,1.0,false,false,false,1,7597.0,false,false,Reign @ Lumen Field 16:09
+2026-05-11,Mon,weekday,,true,249,244,1.01,1.0,false,false,false,0,,false,false,
+2026-05-12,Tue,weekday,,true,241,240,0.98,0.99,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-05-13,Wed,weekday,,true,247,245,1.0,1.01,false,false,false,2,28726.0,false,true,Sounders @ Lumen Field 18:40; Concert @ Climate Pledge Arena 20:00; Concert @ Lumen Field 20:30
+2026-05-14,Thu,weekday,,true,246,241,1.0,0.99,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 20:00
+2026-05-15,Fri,weekday,,true,248,244,1.01,1.0,false,false,false,3,43349.0,false,false,Mariners @ T-Mobile Park 18:40; Reign @ Lumen Field 19:08; Concert @ Lumen Field 20:00
+2026-05-16,Sat,saturday,,true,226,214,1.01,0.98,false,false,false,2,44207.0,false,false,Mariners @ T-Mobile Park 16:17; Sounders @ Lumen Field 18:25
+2026-05-17,Sun,sunday,,true,209,206,1.0,1.0,false,false,false,1,40365.0,false,false,Mariners @ T-Mobile Park 16:22
+2026-05-18,Mon,weekday,,true,247,244,1.0,1.0,false,false,false,1,31409.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-05-19,Tue,weekday,,true,242,243,0.98,1.0,false,false,false,1,28837.0,false,false,Mariners @ T-Mobile Park 18:42
+2026-05-20,Wed,weekday,,true,250,240,1.01,0.99,false,false,false,1,24492.0,false,true,Mariners @ T-Mobile Park 13:10; Storm @ Climate Pledge Arena 19:03
+2026-05-21,Thu,weekday,,true,247,243,1.0,1.0,false,false,false,0,,false,false,
+2026-05-22,Fri,weekday,,true,250,248,1.02,1.02,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:06
+2026-05-23,Sat,saturday,,true,222,221,1.0,1.01,false,false,false,0,,false,true,Show @ Climate Pledge Arena 19:00
+2026-05-24,Sun,sunday,,true,208,206,1.0,1.0,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 15:12
+2026-05-25,Mon,holiday,Memorial Day,true,206,205,0.83,0.83,true,false,false,0,,false,false,
+2026-05-26,Tue,weekday,,true,200,196,0.82,0.81,true,false,false,0,,false,false,
+2026-05-27,Wed,weekday,,true,186,176,0.76,0.72,true,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:02
+2026-05-28,Thu,weekday,,true,202,197,0.82,0.81,true,false,false,0,,false,false,
+2026-05-29,Fri,weekday,,true,199,193,0.81,0.79,true,false,false,1,44198.0,false,false,Mariners @ T-Mobile Park 19:11
+2026-05-30,Sat,saturday,,false,0,0,0.0,0.0,false,false,false,1,44364.0,false,false,Mariners @ T-Mobile Park 19:11
+2026-05-31,Sun,sunday,,false,0,0,0.0,0.0,false,false,false,1,41897.0,false,false,Mariners @ T-Mobile Park 13:11
+2026-06-01,Mon,weekday,,true,172,164,0.7,0.67,true,false,false,1,23037.0,false,false,Mariners @ T-Mobile Park 18:40
+2026-06-02,Tue,weekday,,true,170,191,0.69,0.78,true,false,false,1,28329.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-06-03,Wed,weekday,,true,250,247,1.02,1.01,false,false,false,1,27969.0,false,true,Mariners @ T-Mobile Park 12:42; Storm @ Climate Pledge Arena 19:03
+2026-06-04,Thu,weekday,,true,242,243,0.98,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:00
+2026-06-05,Fri,weekday,,true,250,245,1.02,1.01,false,false,false,0,,false,false,
+2026-06-06,Sat,saturday,,true,223,221,1.0,1.0,false,false,false,0,,false,false,
+2026-06-07,Sun,sunday,,true,210,206,1.01,1.0,false,false,false,0,,false,false,
+2026-06-08,Mon,weekday,,true,246,236,1.0,0.97,false,false,false,0,,false,false,
+2026-06-09,Tue,weekday,,true,240,226,0.98,0.93,false,false,false,0,,false,false,
+2026-06-10,Wed,weekday,,true,241,238,0.98,0.98,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:08
+2026-06-11,Thu,weekday,,true,247,244,1.0,1.0,false,false,false,0,,false,false,
+2026-06-12,Fri,weekday,,true,234,231,0.95,0.95,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:05
+2026-06-13,Sat,saturday,,true,217,219,0.97,0.99,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-06-14,Sun,sunday,,true,205,198,1.0,0.96,false,false,false,0,,false,false,
+2026-06-15,Mon,weekday,,true,284,280,1.16,1.15,true,false,true,1,66775.0,false,false,FIFA World Cup @ Lumen Field 12:00
+2026-06-16,Tue,weekday,,true,232,242,0.95,0.99,false,false,false,1,27396.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-06-17,Wed,weekday,,true,248,246,1.01,1.01,false,false,false,1,28068.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-06-18,Thu,weekday,,true,245,241,1.0,0.99,false,false,false,1,43053.0,false,false,Mariners @ T-Mobile Park 13:11
+2026-06-19,Fri,holiday,Juneteenth,true,288,288,1.3,1.29,true,false,true,2,66925.0,false,false,FIFA World Cup @ Lumen Field 12:00; Mariners @ T-Mobile Park 19:11
+2026-06-20,Sat,saturday,,true,224,221,1.01,1.0,false,false,false,1,45663.0,false,false,Mariners @ T-Mobile Park 19:11
+2026-06-21,Sun,sunday,,true,206,206,1.0,1.0,false,false,false,1,45577.0,false,false,Mariners @ T-Mobile Park 13:11
+2026-06-22,Mon,weekday,,true,244,244,1.0,1.0,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:02
+2026-06-23,Tue,weekday,,true,244,248,1.0,1.02,false,false,false,0,,false,false,
+2026-06-24,Wed,weekday,,true,289,290,1.18,1.19,true,false,true,1,66925.0,false,true,FIFA World Cup @ Lumen Field 12:00; Concert @ Climate Pledge Arena 19:30
+2026-06-25,Thu,weekday,,true,245,245,1.0,1.0,false,false,false,1,47000.0,false,true,Concert @ T-Mobile Park 19:00; Storm @ Climate Pledge Arena 19:03
+2026-06-26,Fri,weekday,,true,281,294,1.15,1.2,true,false,true,1,66925.0,false,false,FIFA World Cup @ Lumen Field 20:00
+2026-06-27,Sat,saturday,,true,223,222,1.0,1.0,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 18:03
+2026-06-28,Sun,sunday,,true,235,233,1.15,1.14,false,false,false,0,,false,false,
+2026-06-29,Mon,weekday,,true,246,245,1.0,1.0,false,false,false,1,37100.0,false,false,Mariners @ T-Mobile Park 18:42
+2026-06-30,Tue,weekday,,true,248,247,1.01,1.01,false,false,false,1,32372.0,false,true,Mariners @ T-Mobile Park 18:41; Concert @ Climate Pledge Arena 19:30
+2026-07-01,Wed,weekday,,true,279,265,1.13,1.08,false,false,true,1,66925.0,false,true,FIFA World Cup @ Lumen Field 13:00; Concert @ Climate Pledge Arena 19:30
+2026-07-02,Thu,weekday,,true,248,235,1.01,0.96,false,false,false,1,36019.0,false,true,Mariners @ T-Mobile Park 18:42; Concert @ Climate Pledge Arena 20:00
+2026-07-03,Fri,holiday,Independence Day (observed),true,211,211,0.91,0.9,false,false,false,1,45391.0,false,false,Mariners @ T-Mobile Park 19:10
+2026-07-04,Sat,holiday,Independence Day,true,233,234,1.0,1.0,false,false,false,1,41181.0,false,true,Mariners @ T-Mobile Park 13:11; Storm @ Climate Pledge Arena 18:03
+2026-07-05,Sun,sunday,,true,203,206,0.99,1.0,false,false,false,1,37415.0,false,false,Mariners @ T-Mobile Park 14:06
+2026-07-06,Mon,weekday,,true,287,286,1.17,1.17,true,false,true,1,66925.0,false,false,FIFA World Cup @ Lumen Field 17:00
+2026-07-07,Tue,weekday,,true,244,244,0.99,1.0,false,false,false,0,,false,false,
+2026-07-08,Wed,weekday,,true,247,245,1.0,1.0,false,false,false,0,,false,false,
+2026-07-09,Thu,weekday,,true,217,135,0.88,0.55,true,false,false,0,,false,false,
+2026-07-10,Fri,weekday,,true,245,245,1.0,1.0,false,false,false,0,,false,false,
+2026-07-11,Sat,saturday,,true,224,222,1.01,1.0,false,false,false,0,,false,false,
+2026-07-12,Sun,sunday,,true,205,205,1.0,1.0,false,false,false,1,14793.0,false,false,Reign @ Lumen Field 13:16
+2026-07-13,Mon,weekday,,true,247,248,1.0,1.01,false,false,false,0,,false,false,
+2026-07-14,Tue,weekday,,true,246,244,1.0,1.0,false,false,false,0,,false,false,
+2026-07-15,Wed,weekday,,true,240,234,0.98,0.96,false,false,false,0,,false,false,
+2026-07-16,Thu,weekday,,true,237,245,0.96,1.0,false,false,false,2,35383.0,false,false,Sounders @ Lumen Field 19:46; Concert @ Lumen Field 20:00
+2026-07-17,Fri,weekday,,true,250,246,1.02,1.0,false,false,false,1,42595.0,false,false,Mariners @ T-Mobile Park 19:11
+2026-07-18,Sat,saturday,,true,222,222,1.0,1.0,false,false,false,2,43485.0,false,false,Mariners @ T-Mobile Park 17:09; Concert @ Lumen Field 19:00
+2026-07-19,Sun,sunday,,true,204,203,1.0,0.99,false,false,false,1,36204.0,false,true,Mariners @ T-Mobile Park 13:12; Concert @ Climate Pledge Arena 18:30
+2026-07-20,Mon,weekday,,true,240,237,0.98,0.97,false,false,false,1,35929.0,false,true,Mariners @ T-Mobile Park 18:42; Storm @ Climate Pledge Arena 19:08
+2026-07-21,Tue,weekday,,true,242,244,0.98,1.0,false,false,false,1,35239.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-07-22,Wed,weekday,,true,245,241,1.0,0.98,false,false,false,1,38236.0,false,true,Storm @ Climate Pledge Arena 12:03; Mariners @ T-Mobile Park 12:42
+2026-07-23,Thu,weekday,,true,246,246,1.0,1.0,false,false,false,0,,false,false,
+2026-07-24,Fri,weekday,,true,249,247,1.01,1.01,false,false,false,0,,false,false,
+2026-07-25,Sat,saturday,,true,223,221,1.0,1.0,false,false,false,0,,false,false,
+2026-07-26,Sun,sunday,,true,251,0,1.23,0.0,true,false,false,0,,false,false,
+2026-07-27,Mon,weekday,,true,245,247,1.0,1.01,false,false,false,0,,false,false,
+2026-07-28,Tue,weekday,,true,248,222,1.01,0.9,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 18:34
+2026-07-29,Wed,weekday,,true,247,224,1.0,0.91,false,false,false,0,,false,false,
+2026-07-30,Thu,weekday,,true,249,227,1.01,0.92,false,false,false,0,,false,false,
+2026-07-31,Fri,weekday,,true,246,249,1.0,1.01,false,false,false,1,43489.0,false,false,Mariners @ T-Mobile Park 19:11
+2026-08-01,Sat,saturday,,true,220,216,0.99,0.98,false,false,false,2,55225.0,false,false,Mariners @ T-Mobile Park 13:12; Concert @ Lumen Field 17:30
+2026-08-02,Sun,sunday,,true,101,101,0.5,0.49,true,false,false,1,41710.0,false,true,Mariners @ T-Mobile Park 13:12; Concert @ Climate Pledge Arena 19:00
+2026-08-03,Mon,weekday,,true,247,246,1.0,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-08-04,Tue,weekday,,true,230,229,0.93,0.93,false,false,false,1,35752.0,false,true,Mariners @ T-Mobile Park 18:41; Concert @ Climate Pledge Arena 20:00
+2026-08-05,Wed,weekday,,true,249,242,1.01,0.98,false,false,false,1,40743.0,false,true,Concert @ Climate Pledge Arena 18:30; Mariners @ T-Mobile Park 18:42
+2026-08-06,Thu,weekday,,true,222,218,0.9,0.89,false,false,false,1,26750.0,false,false,Mariners @ T-Mobile Park 13:11
+2026-08-07,Fri,weekday,,true,248,246,1.01,1.0,false,false,false,1,39468.0,false,true,Mariners @ T-Mobile Park 18:46; Concert @ Climate Pledge Arena 20:00
+2026-08-08,Sat,saturday,,true,219,221,0.99,1.0,false,false,false,2,68000.0,false,false,Concert @ Lumen Field 17:20; Mariners @ T-Mobile Park 19:03
+2026-08-09,Sun,sunday,,true,205,205,1.0,1.0,false,false,false,2,35839.0,false,false,Mariners @ T-Mobile Park 13:11; Reign @ Lumen Field 18:09
+2026-08-10,Mon,weekday,,true,243,243,0.99,0.99,false,false,false,1,7000.0,false,true,Storm @ Climate Pledge Arena 19:08; Concert @ Lumen Field 19:30
+2026-08-11,Tue,weekday,,true,246,246,1.0,1.0,false,false,false,0,,false,false,
+2026-08-12,Wed,weekday,,true,247,243,1.0,0.99,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-08-13,Thu,weekday,,true,246,248,1.0,1.01,false,false,false,0,,false,false,
+2026-08-14,Fri,weekday,,true,250,247,1.02,1.0,false,false,false,1,7646.0,false,true,Storm @ Climate Pledge Arena 19:06; Reign @ Lumen Field 19:12
+2026-08-15,Sat,saturday,,true,222,223,1.0,1.0,false,false,false,0,,false,false,
+2026-08-16,Sun,sunday,,true,204,205,1.0,1.0,false,false,false,2,30026.0,false,true,Storm @ Climate Pledge Arena 14:03; Sounders @ Lumen Field 19:42; Concert @ Lumen Field 20:00
+2026-08-17,Mon,weekday,,true,248,246,1.01,1.0,false,false,false,0,,false,false,
+2026-08-18,Tue,weekday,,true,239,255,0.97,1.04,false,false,false,0,,false,false,
+2026-08-19,Wed,weekday,,true,240,259,0.98,1.05,false,false,false,2,28836.0,false,false,Concert @ Lumen Field 18:00; Sounders @ Lumen Field 18:40
+2026-08-20,Thu,weekday,,true,232,259,0.94,1.05,false,false,false,0,,false,false,
+2026-08-21,Fri,weekday,,true,248,247,1.01,1.0,false,false,false,1,46018.0,false,false,Mariners @ T-Mobile Park 19:10
+2026-08-22,Sat,saturday,,true,222,219,1.0,0.99,false,false,false,1,45681.0,false,true,Mariners @ T-Mobile Park 16:16; Concert @ Climate Pledge Arena 19:30
+2026-08-23,Sun,sunday,,true,204,205,1.0,1.0,false,false,false,1,44649.0,false,true,Mariners @ T-Mobile Park 13:12; Concert @ Climate Pledge Arena 20:00
+2026-08-24,Mon,weekday,,true,244,246,0.99,1.0,false,false,false,1,35293.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-08-25,Tue,weekday,,true,245,243,0.99,0.99,false,false,false,1,37600.0,false,false,Mariners @ T-Mobile Park 18:42
+2026-08-26,Wed,weekday,,true,249,248,1.01,1.01,false,false,false,2,68000.0,false,true,Mariners @ T-Mobile Park 13:13; Concert @ Lumen Field 19:00; Storm @ Climate Pledge Arena 19:08
+2026-08-27,Thu,weekday,,true,247,250,1.0,1.02,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 18:30
+2026-08-28,Fri,weekday,,true,211,248,0.85,1.01,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:00
+2026-08-29,Sat,saturday,,true,222,222,1.0,1.0,false,false,false,1,38287.0,false,false,Sounders @ Lumen Field 13:40
+2026-08-30,Sun,sunday,,true,206,206,1.01,1.0,false,false,false,2,43000.0,false,true,Storm @ Climate Pledge Arena 14:03; Reign @ Lumen Field 16:08; Concert @ T-Mobile Park 19:00
+2026-08-31,Mon,weekday,,true,249,246,1.01,1.0,false,false,false,1,43000.0,false,false,Concert @ T-Mobile Park 19:00
+2026-09-01,Tue,weekday,,true,246,250,1.0,1.02,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:00
+2026-09-02,Wed,weekday,,true,242,247,0.98,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:00
+2026-09-03,Thu,weekday,,true,247,247,1.0,1.0,false,false,false,1,27368.0,false,false,Mariners @ T-Mobile Park 18:42
+2026-09-04,Fri,weekday,,true,249,248,1.01,1.01,false,false,false,1,34134.0,false,false,Mariners @ T-Mobile Park 19:11
+2026-09-05,Sat,saturday,,true,225,222,1.01,1.0,false,false,false,3,40950.0,false,true,Sounders @ Lumen Field 17:40; Mariners @ T-Mobile Park 18:42; Concert @ Climate Pledge Arena 20:00; Concert @ Lumen Field 20:15
+2026-09-06,Sun,sunday,,true,196,190,0.96,0.93,false,false,false,2,36867.0,true,false,UW Huskies football @ Husky Stadium 13:03; Mariners @ T-Mobile Park 13:12; Reign @ Lumen Field 18:09
+2026-09-07,Mon,holiday,Labor Day,true,207,206,1.0,1.0,false,false,false,0,,false,false,
+2026-09-08,Tue,weekday,,true,247,246,1.0,1.0,false,false,false,1,35476.0,false,true,Mariners @ T-Mobile Park 18:41; Concert @ Climate Pledge Arena 20:00
+2026-09-09,Wed,weekday,,true,247,249,1.0,1.01,false,true,false,2,68744.0,false,false,Mariners @ T-Mobile Park 13:11; Seahawks @ Lumen Field 17:23
+2026-09-10,Thu,weekday,,true,246,245,1.0,1.0,false,false,false,1,24784.0,false,false,Mariners @ T-Mobile Park 13:11
+2026-09-11,Fri,weekday,,true,246,243,1.0,0.99,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 20:00
+2026-09-12,Sat,saturday,,true,223,222,1.0,1.0,false,false,false,1,8191.0,true,false,UW Huskies football @ Husky Stadium 12:36; Reign @ Lumen Field 17:09
+2026-09-13,Sun,sunday,,true,194,206,0.95,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:00
+2026-09-14,Mon,weekday,,true,249,248,1.01,1.01,false,false,false,0,,false,false,
+2026-09-15,Tue,weekday,,true,232,229,0.94,0.93,false,false,false,0,,false,false,
+2026-09-16,Wed,weekday,,true,233,229,0.94,0.93,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 20:00
+2026-09-17,Thu,weekday,,true,233,228,0.94,0.93,false,false,false,0,,false,true,Storm @ Climate Pledge Arena 19:14
+2026-09-18,Fri,weekday,,true,250,246,1.01,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-09-19,Sat,saturday,,true,226,221,1.01,1.0,false,false,false,1,68000.0,true,false,UW Huskies football @ Husky Stadium 16:16; Other sports @ Lumen Field 17:00
+2026-09-20,Sun,sunday,,true,212,206,1.03,1.0,false,false,false,0,,false,false,
+2026-09-21,Mon,weekday,,true,247,245,1.0,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-09-22,Tue,weekday,,true,247,245,1.0,1.0,false,false,false,1,33382.0,false,false,Mariners @ T-Mobile Park 18:41
+2026-09-23,Wed,weekday,,true,249,244,1.0,1.0,false,false,false,2,28649.0,false,true,Sounders @ Lumen Field 18:40; Mariners @ T-Mobile Park 19:12; Storm @ Climate Pledge Arena 19:15
+2026-09-24,Thu,weekday,,true,248,241,1.0,0.98,false,false,false,2,31032.0,false,false,Mariners @ T-Mobile Park 18:42; Concert @ Lumen Field 19:00
+2026-09-25,Fri,weekday,,true,249,243,1.01,0.99,false,false,false,3,40678.0,false,false,Reign @ Lumen Field 17:39; Concert @ Lumen Field 19:00; Mariners @ T-Mobile Park 19:11
+2026-09-26,Sat,saturday,,true,228,220,1.02,1.0,false,false,false,2,40308.0,true,false,Sounders @ Lumen Field 17:40; Mariners @ T-Mobile Park 18:42; UW Huskies football @ Husky Stadium 20:03
+2026-09-27,Sun,sunday,,true,209,206,1.01,1.02,false,false,false,2,44761.0,false,false,Mariners @ T-Mobile Park 12:11; Concert @ Lumen Field 19:00
+2026-09-28,Mon,weekday,,true,248,242,1.0,0.99,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 18:30
+2026-09-29,Tue,weekday,,true,231,230,0.94,0.94,false,false,false,0,,false,false,
+2026-09-30,Wed,weekday,,true,248,243,1.0,0.99,false,false,false,0,,false,false,
+2026-10-01,Thu,weekday,,true,246,241,1.0,0.99,false,false,false,1,28587.0,false,true,Sounders @ Lumen Field 18:40; Concert @ Climate Pledge Arena 19:00
+2026-10-02,Fri,weekday,,true,243,239,0.98,0.98,false,false,false,1,6952.0,false,true,Concert @ Climate Pledge Arena 18:30; Reign @ Lumen Field 19:09
+2026-10-03,Sat,saturday,,true,224,221,1.0,1.0,false,false,false,1,7000.0,false,true,Concert @ Lumen Field 19:00; Concert @ Climate Pledge Arena 20:00
+2026-10-04,Sun,sunday,,true,207,201,1.0,1.02,false,true,false,1,68691.0,false,true,Seahawks @ Lumen Field 13:25; Kraken @ Climate Pledge Arena 17:17
+2026-10-05,Mon,weekday,,true,246,242,1.0,0.99,false,false,false,0,,false,false,
+2026-10-06,Tue,weekday,,true,248,247,1.0,1.01,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 18:48
+2026-10-07,Wed,weekday,,true,249,247,1.01,1.01,false,false,false,0,,false,false,
+2026-10-08,Thu,weekday,,true,254,246,1.03,1.01,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-10-09,Fri,weekday,,true,251,246,1.01,1.01,false,false,false,0,,true,true,UW Huskies football @ Husky Stadium 18:03; Concert @ Climate Pledge Arena 20:00
+2026-10-10,Sat,saturday,,true,224,220,1.0,1.0,false,false,false,1,7000.0,false,true,Concert @ Lumen Field 19:00; Concert @ Climate Pledge Arena 19:30
+2026-10-11,Sun,sunday,,true,197,198,0.95,0.99,false,true,false,1,68664.0,false,false,Seahawks @ Lumen Field 13:25
+2026-10-12,Mon,holiday,Indigenous Peoples Day,true,251,247,1.0,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-10-13,Tue,weekday,,true,248,248,1.0,1.02,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-10-14,Wed,weekday,,true,249,247,1.01,1.01,false,false,false,0,,false,false,
+2026-10-15,Thu,weekday,,true,249,242,1.0,0.99,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-10-16,Fri,weekday,,true,249,238,1.0,0.98,false,false,false,0,,false,false,
+2026-10-17,Sat,saturday,,true,230,0,1.03,0.0,true,false,false,1,33007.0,false,true,Sounders @ Lumen Field 19:40; Concert @ Climate Pledge Arena 20:30
+2026-10-18,Sun,sunday,,true,252,0,1.22,0.0,true,false,false,0,,false,false,
+2026-10-19,Mon,weekday,,true,249,230,1.0,0.94,false,false,false,0,,false,false,
+2026-10-20,Tue,weekday,,true,249,229,1.0,0.94,false,false,false,1,7000.0,false,true,Kraken @ Climate Pledge Arena 18:48; Concert @ Lumen Field 19:00
+2026-10-21,Wed,weekday,,true,245,248,0.99,1.02,false,false,false,0,,false,false,
+2026-10-22,Thu,weekday,,true,241,226,0.97,0.93,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-10-23,Fri,weekday,,true,245,245,0.99,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-10-24,Sat,saturday,,true,199,186,0.89,0.85,true,false,false,1,7000.0,false,true,Kraken @ Climate Pledge Arena 19:08; Concert @ Lumen Field 20:00
+2026-10-25,Sun,sunday,,true,195,188,0.94,0.95,false,true,false,1,68740.0,false,false,Seahawks @ Lumen Field 17:22
+2026-10-26,Mon,weekday,,true,247,246,1.0,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:30
+2026-10-27,Tue,weekday,,true,246,245,0.99,1.0,false,false,false,0,,false,false,
+2026-10-28,Wed,weekday,,true,247,244,1.0,1.0,false,false,false,1,29036.0,false,true,Kraken @ Climate Pledge Arena 19:08; Sounders @ Lumen Field 19:35
+2026-10-29,Thu,weekday,,true,198,197,0.8,0.8,true,false,false,0,,false,false,
+2026-10-30,Fri,weekday,,true,249,244,1.0,1.0,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 17:00
+2026-10-31,Sat,saturday,,true,222,204,0.99,0.93,false,false,false,1,7000.0,false,true,Concert @ Lumen Field 17:00; Concert @ Climate Pledge Arena 19:30
+2026-11-01,Sun,sunday,,true,206,192,1.0,0.97,false,false,false,1,16095.0,false,false,Reign @ Lumen Field 14:09
+2026-11-02,Mon,weekday,,true,251,247,1.01,1.01,false,true,false,1,68739.0,false,false,Seahawks @ Lumen Field 17:16
+2026-11-03,Tue,weekday,,true,248,247,1.0,1.0,false,false,false,1,7000.0,false,false,Concert @ Lumen Field 20:00
+2026-11-04,Wed,weekday,,true,246,245,0.99,1.0,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 19:08
+2026-11-05,Thu,weekday,,true,239,237,0.96,0.97,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 19:00
+2026-11-06,Fri,weekday,,true,247,247,1.0,1.01,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-11-07,Sat,saturday,,true,223,224,0.99,1.06,false,false,false,2,40171.0,true,true,UW Huskies football @ Husky Stadium 12:40; Kraken @ Climate Pledge Arena 14:09; Sounders @ Lumen Field 16:10; Concert @ Lumen Field 19:00
+2026-11-08,Sun,sunday,,true,207,206,1.0,1.06,false,true,false,1,68636.0,false,false,Seahawks @ Lumen Field 13:25
+2026-11-09,Mon,weekday,,true,246,227,0.99,0.93,false,false,false,0,,false,false,
+2026-11-10,Tue,weekday,,true,242,241,0.98,0.98,false,false,false,0,,false,false,
+2026-11-11,Wed,holiday,Veterans Day,true,250,247,1.12,1.11,false,false,false,0,,false,false,
+2026-11-12,Thu,weekday,,true,248,247,1.0,1.01,false,false,false,0,,false,false,
+2026-11-13,Fri,weekday,,true,248,246,1.0,1.0,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-11-14,Sat,saturday,,true,271,0,1.2,0.0,true,false,false,0,,false,false,
+2026-11-15,Sun,sunday,,true,199,0,0.96,0.0,true,false,false,0,,false,false,
+2026-11-16,Mon,weekday,,true,249,245,1.01,1.0,false,false,false,0,,false,false,
+2026-11-17,Tue,weekday,,true,249,248,1.01,1.01,false,false,false,0,,false,true,Concert @ Climate Pledge Arena 20:00
+2026-11-18,Wed,weekday,,true,250,247,1.01,1.01,false,false,false,0,,false,false,
+2026-11-19,Thu,weekday,,true,237,238,0.96,0.97,false,false,false,1,29628.0,false,true,Kraken @ Climate Pledge Arena 18:48; Sounders @ Lumen Field 19:10
+2026-11-20,Fri,weekday,,true,249,234,1.01,0.96,false,false,false,0,,false,false,
+2026-11-21,Sat,saturday,,true,226,222,1.01,1.04,false,false,false,0,,true,false,UW Huskies football @ Husky Stadium 12:33
+2026-11-22,Sun,sunday,,true,208,205,1.01,1.03,false,false,false,0,,false,false,
+2026-11-23,Mon,weekday,,true,247,248,1.0,1.01,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 18:48
+2026-11-24,Tue,weekday,,true,246,237,1.0,0.97,false,false,false,0,,false,false,
+2026-11-25,Wed,weekday,,true,251,246,1.02,1.0,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 18:48
+2026-11-26,Thu,holiday,Thanksgiving,true,206,206,0.92,0.93,false,false,false,0,,false,false,
+2026-11-27,Fri,holiday,Day after Thanksgiving,true,224,222,1.0,1.0,false,false,false,0,,false,false,
+2026-11-28,Sat,saturday,,true,226,222,1.0,1.0,false,false,false,1,7000.0,false,true,Kraken @ Climate Pledge Arena 19:10; Concert @ Lumen Field 20:00
+2026-11-29,Sun,sunday,,true,209,205,1.01,1.0,false,false,false,0,,false,false,
+2026-11-30,Mon,weekday,,true,247,247,1.0,1.0,false,false,false,0,,false,false,
+2026-12-01,Tue,weekday,,true,249,248,1.01,1.01,false,false,false,0,,false,true,Kraken @ Climate Pledge Arena 18:48
+2026-12-02,Wed,weekday,,true,147,145,0.6,0.59,true,false,false,0,,false,false,
